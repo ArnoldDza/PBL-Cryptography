@@ -1,0 +1,72 @@
+# -------------------------
+# Node Modules
+# -------------------------
+node_modules/
+client/node_modules/
+backend/node_modules/
+
+# -------------------------
+# Build outputs
+# -------------------------
+dist/
+build/
+client/dist/
+client/build/
+backend/dist/
+backend/build/
+
+# Next.js / Vite / React cache
+.cache/
+client/.cache/
+backend/.cache/
+
+# Bundler caches
+*.pack
+*.cache
+*.parcel-cache
+
+# -------------------------
+# Testing
+# -------------------------
+coverage/
+*.log
+
+# -------------------------
+# Environment Files
+# -------------------------
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Do NOT ignore .env.sample
+!.env.sample
+
+# -------------------------
+# IDE / OS files
+# -------------------------
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# TypeScript
+# -------------------------
+*.tsbuildinfo
+
+# -------------------------
+# Yarn / npm junk
+# -------------------------
+.yarn/*
+.pnpm-store/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# -------------------------
+# Optional: lock files (if using only one lock system)
+# -------------------------
+# package-lock.json
+# yarn.lock
